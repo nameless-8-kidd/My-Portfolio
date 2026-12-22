@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <title>Shaun Khalira | Software Developer Portfolio</title>
+    <meta name="description" content="Explore the software development portfolio of Shaun Khalira, featuring Java desktop applications, web development projects and practical digital solutions.">
+    <meta name="author" content="Shaun Khalira">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shaun Khalira | Software Developer Portfolio">
+    <meta property="og:description" content="Java applications, web development and practical software projects by Shaun Khalira.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Shaun Khalira | Software Developer Portfolio">
+    <meta name="twitter:description" content="Java applications, web development and practical software projects by Shaun Khalira.">
+    <meta name="theme-color" content="#274245">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23274245'/%3E%3Ctext x='32' y='43' font-size='30' font-weight='700' text-anchor='middle' font-family='sans-serif' fill='%23dfd6ae'%3ESK%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    
+    <script>
+        (function () {
+            var root = document.documentElement;
+            root.classList.add("js");
+            try {
+                var saved = JSON.parse(localStorage.getItem("portfolioTheme") || "null");
+                var map = { background: "bg", surface: "surface", accent: "accent", text: "text", muted: "muted", border: "border" };
+                if (saved && saved.palette && Object.keys(map).every(function (key) { return typeof saved.palette[key] === "string" && /^#[0-9a-f]{6}$/i.test(saved.palette[key]); })) {
+                    Object.keys(map).forEach(function (key) { root.style.setProperty("--theme-" + map[key], saved.palette[key]); });
+                }
+            } catch (e) { /* storage unavailable: keep the default theme */ }
+            // Safety net: if index.js never loads, don't leave content hidden.
+            setTimeout(function () {
+                if (!window.__portfolioReady) { root.classList.remove("js"); }
+            }, 4000);
+        })();
+    </script>
+    <script src="index.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Shaun Khalira Phiri",
+      "jobTitle": "Aspiring Software Developer",
+      "description": "IT System Development student building Java desktop applications and responsive web projects.",
+      "email": "shaunkhalira74@gmail.com",
+      "telephone": "+27-75-487-1261",
+      "sameAs": [
+        "https://github.com/nameless-8-kidd",
+        "https://www.linkedin.com/in/shaun-khalira-2a2879404"
+      ],
+      "knowsAbout": ["Java", "JavaScript", "HTML", "CSS", "Web Development", "Software Development"]
+    }
+    </script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Main">
+            <a class="brand" href="#home" aria-label="Shaun Khalira home"><span class="brand-mark">SK</span><span class="brand-name">Shaun Khalira<small>Software Developer Portfolio</small></span></a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- ================= HOME ================= -->
+        <section id="home" class="landing" aria-labelledby="hero-title">
+            <div class="hero-grid">
+                <div class="hero-info">
+                    <p class="hero-eyebrow" data-reveal><span class="status-dot" aria-hidden="true"></span> IT SYSTEM DEVELOPMENT STUDENT</p>
+                    <p class="hero-greeting" data-reveal>Hello, I'm</p>
+                    <h1 id="hero-title" data-reveal>Shaun Khalira<span class="hero-period">.</span></h1>
+                    <p class="hero-role" data-reveal> Aspiring Software Developer <span aria-hidden="true">&amp;</span> Problem Solver</p>
+                    <p class="hero-lead" data-reveal>
+                        I build practical digital solutions, from Java desktop applications to responsive web experiences.
+                        I enjoy turning real-world problems into useful, thoughtfully designed software.
+                    </p>
+                    <div class="hero-actions" data-reveal>
+                        <a class="btn" href="#projects">Explore my projects <span aria-hidden="true">&rarr;</span></a>
+                        <a class="btn btn-outline" href="downloads/Shaun-Khalira-Phiri-CV.docx" download>Download CV <span aria-hidden="true">&#8595;</span></a>
+                    </div>
+                    <div class="hero-socials" data-reveal aria-label="Professional profiles">
+                        <a href="https://github.com/nameless-8-kidd" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">&#8599;</span></a>
+                        <a href="https://www.linkedin.com/in/shaun-khalira-2a2879404" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+                        <a href="mailto:shaunkhalira74@gmail.com">Email <span aria-hidden="true">&#8599;</span></a>
+                    </div>
+                </div>
+
+                <aside class="hero-showcase" aria-label="Developer profile highlights" data-reveal="mask">
+                    <div class="showcase-topline"><span>DEVELOPER PROFILE</span><span>2026 / 2027</span></div>
+                    <div class="showcase-monogram" aria-hidden="true">SK<span>.</span></div>
+                    <div class="showcase-caption">
+                        <p class="showcase-label">CURRENT FOCUS</p>
+                        <h2>Building with purpose.</h2>
+                        <p>Java&nbsp; / &nbsp;JavaScript&nbsp; / &nbsp;Web Development</p>
+                    </div>
+                    <div class="showcase-bottom">
+                        <span><strong>03</strong> Featured projects</span>
+                        <span><strong>02</strong> Development environments</span>
+                    </div>
+                </aside>
+
+                <div class="hero-bottomline" data-reveal="line">
+                    <div class="hero-fact"><span>01</span><p>Based in <strong>South Africa</strong></p></div>
+                    <div class="hero-fact"><span>02</span><p>Studying <strong>IT System Development</strong></p></div>
+                    <div class="hero-fact"><span>03</span><p>Interested in <strong>Software &amp; Web Development</strong></p></div>
+                </div>
+
+                <div class="hero-themes" data-reveal>
+                    <div class="theme-picker-copy">
+                        <p class="themes-label" id="theme-label">Make it yours</p>
+                        <p class="theme-helper">Choose a colour palette for the entire portfolio.</p>
+                    </div>
+                    <div class="theme-carousel" role="group" aria-roledescription="carousel" aria-labelledby="theme-label">
+                        <button class="theme-nav prev" id="themePrev" type="button" aria-label="Previous themes">&#10094;</button>
+                        <div class="cards" id="themeTrack">
+                            <button class="cad" type="button" aria-pressed="false" aria-label="Select Forest colour theme"><img src="images/1.jpg" alt="" width="120" height="120" decoding="async" loading="lazy"></button>
+                            <button class="cad" type="button" aria-pressed="false" aria-label="Select Earth colour theme"><img src="images/2.png" alt="" width="120" height="120" decoding="async" loading="lazy"></button>
+                            <button class="cad" type="button" aria-pressed="false" aria-label="Select Sage colour theme"><img src="images/3.png" alt="" width="120" height="120" decoding="async" loading="lazy"></button>
+                            <button class="cad" type="button" aria-pressed="false" aria-label="Select Midnight colour theme"><img src="images/4.jpg" alt="" width="120" height="120" decoding="async" loading="lazy"></button>
+                        </div>
+                        <button class="theme-nav next" id="themeNext" type="button" aria-label="Next themes">&#10095;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="project section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+
+                <div class="m1 project-section-heading" data-reveal>
+                    <span class="project-section-kicker">SELECTED WORK · 2024—2026</span>
+                    <h2 id="projects-title">Projects that solve real problems<span class="accent">.</span></h2>
+                    <p>A selection of web and desktop applications built through coursework and independent practice. Explore the problem, the solution and the work behind each project.</p>
+                </div>
+
+                <div class="projects-showcase" data-reveal>
+                    <article class="project-feature project-card project-card-ticketforge">
+                        <div class="project-feature-visual">
+                            <img src="images/screenshots/ticket-forge-admin-dashboard.png" alt="Actual Ticket Forge administrator dashboard showing booking overview and management tools" width="1200" height="720" loading="lazy" decoding="async">
+                            <span class="project-type">DESKTOP + WEB</span>
+                            <span class="project-visual-note">FEATURED CASE STUDY</span>
+                        </div>
+                        <div class="project-feature-content">
+                            <div class="project-card-top"><span class="project-index">01 / 03</span><span class="project-status">FEATURED PROJECT</span></div>
+                            <p class="project-eyebrow">EVENTS · MOVIES · TRANSPORT</p>
+                            <h3>Ticket Forge</h3>
+                            <p class="project-summary">A unified ticket booking and management system bringing event, movie and transport reservations into one experience, supported by administrator tools and interactive seat selection.</p>
+                            <ul class="project-highlights" aria-label="Project highlights">
+                                <li>Interactive seat selection</li><li>Booking and listing management</li><li>Customer and administrator workflows</li>
+                            </ul>
+                            <div class="project-tech-list" aria-label="Technologies"><span>Java 17</span><span>Java Swing</span><span>JavaScript</span><span>HTML &amp; CSS</span></div>
+                            <div class="project-card-foot"><span class="project-platform">Desktop application · Browser pages</span><a href="ticket-forge.html">Explore case study <span aria-hidden="true">&rarr;</span></a></div>
+                        </div>
+                    </article>
+
+                    <div class="project-support-grid" aria-label="More projects">
+                        <article class="project-card project-card-nextup">
+                            <div class="project-image">
+                                <img src="images/project-nextup.svg" alt="Illustrative cover for the Next Up student academic planner" width="600" height="360" loading="lazy" decoding="async">
+                                <span class="project-type">WEB APPLICATION</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-card-top"><span class="project-index">02 / 03</span><span class="project-status">PERSONAL PROJECT</span></div>
+                                <h3>Next Up</h3>
+                                <p>A student planner combining tasks, class schedules, catch-up workflows and AI-assisted study tools in one organised workspace.</p>
+                                <div class="project-tech-list" aria-label="Technologies"><span>HTML &amp; CSS</span><span>JavaScript</span><span>Node.js</span><span>PWA</span></div>
+                                <div class="project-card-foot"><span class="project-platform">Browser · Offline-first</span><a href="next-up.html">Explore case study <span aria-hidden="true">&rarr;</span></a></div>
+                            </div>
+                        </article>
+
+                        <article class="project-card project-card-trustbank">
+                            <div class="project-image">
+                                <img src="images/project-banking.svg" alt="Illustrative Trust Bank cover representing a Java console banking application" width="600" height="360" loading="lazy" decoding="async">
+                                <span class="project-type">JAVA APPLICATION</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-card-top"><span class="project-index">03 / 03</span><span class="project-status">TEAM PROJECT</span></div>
+                                <h3>Trust Bank</h3>
+                                <p>A Java banking management assignment covering customer accounts, balance enquiries, deposits, withdrawals, transfers and transaction history.</p>
+                                <div class="project-tech-list" aria-label="Technologies"><span>Java</span><span>OOP</span><span>NetBeans</span><span>Apache Ant</span></div>
+                                <div class="project-card-foot"><span class="project-platform">Java · Console-based</span><a href="trust-bank.html">Explore case study <span aria-hidden="true">&rarr;</span></a></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= SKILLS ================= -->
+        <section id="skills" class="skill section" aria-labelledby="skills-title">
+            <div class="container">
+
+                <div class="skill-heading" data-reveal>
+                    <h2 id="skills-title">Skills<span class="accent">.</span></h2>
+                    <p>
+                        Technologies, tools and practices I use to turn ideas
+                        into functional digital experiences.
+                    </p>
+                </div>
+
+                <div class="skill-grid">
+
+                    <article class="skill-card backend" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">01 / DEVELOPMENT</span>
+                            <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+                        </div>
+                        <h3>Languages &amp; Backend</h3>
+                        <p class="card-description">Building application logic and working with programming fundamentals.</p>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <h4>Java</h4>
+                                <p>Swing, OOP, DAO pattern</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>C++</h4>
+                                <p>Procedural programming &amp; introductory OOP</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>Spring Boot / Servlets</h4>
+                                <p>Applied in student portal development</p>
+                            </div>
+                        </div>
+                        <span class="card-decoration" aria-hidden="true">&lt;/&gt;</span>
+                    </article>
+
+                    <article class="skill-card frontend" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">02 / WEB</span>
+                            <span class="card-icon" aria-hidden="true">&lt;/&gt;</span>
+                        </div>
+                        <h3>Frontend &amp; Web</h3>
+                        <p class="card-description">Creating structured, responsive and interactive web experiences.</p>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <h4>HTML5</h4>
+                                <p>Semantic structure</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>CSS3</h4>
+                                <p>Responsive layouts and styling</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>JavaScript</h4>
+                                <p>DOM manipulation and interactivity</p>
+                            </div>
+                        </div>
+                        <span class="card-decoration" aria-hidden="true">HTML / CSS / JS</span>
+                    </article>
+
+                    <article class="skill-card tools" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">03 / TOOLKIT</span>
+                            <span class="card-icon" aria-hidden="true">&#9881;</span>
+                        </div>
+                        <h3>Tools &amp; Practice</h3>
+                        <p class="card-description">Tools and workflows that support my development process.</p>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <h4>Git &amp; GitHub</h4>
+                                <p>Feature-branch workflow</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>IntelliJ IDEA</h4>
+                                <p>Primary Java IDE</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>NetBeans</h4>
+                                <p>Java Swing application development</p>
+                            </div>
+                        </div>
+                        <span class="card-decoration" aria-hidden="true">TOOLS &amp; WORKFLOW</span>
+                    </article>
+
+                    <article class="skill-card database" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">04 / DATA</span>
+                            <span class="card-icon" aria-hidden="true">&#9638;</span>
+                        </div>
+                        <h3>Database Development</h3>
+                        <p class="card-description">Organising information and developing structured database solutions.</p>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <h4>SQL / MySQL</h4>
+                                <p>Schema design and queries</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>Data modelling</h4>
+                                <p>Structuring application data</p>
+                            </div>
+                        </div>
+                        <span class="card-decoration" aria-hidden="true">STRUCTURE / QUERY</span>
+                    </article>
+
+                    <article class="skill-card workflow" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">05 / PROCESS</span>
+                            <span class="card-icon" aria-hidden="true">&#8599;</span>
+                        </div>
+                        <h3>Development Workflow</h3>
+                        <p class="card-description">Approaching development through planning, iteration and collaborative work.</p>
+                        <ol class="workflow-points">
+                            <li class="workflow-point"><span>01</span><p>Plan and structure</p></li>
+                            <li class="workflow-point"><span>02</span><p>Develop and test</p></li>
+                            <li class="workflow-point"><span>03</span><p>Improve and refine</p></li>
+                        </ol>
+                        <span class="card-decoration" aria-hidden="true">BUILD / TEST / IMPROVE</span>
+                    </article>
+
+                    <article class="skill-card analysis" data-reveal>
+                        <div class="card-top">
+                            <span class="card-number">06 / PLANNING</span>
+                            <span class="card-icon" aria-hidden="true">&#8984;</span>
+                        </div>
+                        <h3>Systems Analysis &amp; Design</h3>
+                        <p class="card-description">Translating requirements into structured systems and practical solutions.</p>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <h4>Systems analysis</h4>
+                                <p>Requirements to structure</p>
+                            </div>
+                            <div class="skill-item">
+                                <h4>Project management</h4>
+                                <p>Coursework and team delivery</p>
+                            </div>
+                        </div>
+                        <span class="card-decoration" aria-hidden="true">PLAN WITH PURPOSE</span>
+                    </article>
+
+                </div>
+
+                <div class="skill-footer" aria-hidden="true">
+                    <span data-reveal="line"></span>
+                    <p data-reveal="fade">Always learning. Always building.</p>
+                    <span data-reveal="line"></span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+        <section id="about" class="me section" aria-labelledby="about-title">
+            <div class="container">
+                <div class="me-grid">
+
+                    <div class="me-heading" data-reveal>
+                        <h2 id="about-title">About me</h2>
+                    </div>
+
+                    <div class="me-item item-one" data-reveal="right">
+                        <span class="me-number">01</span>
+                        <h3>Who I am</h3>
+                        <p>I'm a creative developer passionate about turning ideas into meaningful digital experiences.</p>
+                    </div>
+
+                    <div class="me-item item-two" data-reveal="left">
+                        <span class="me-number">02</span>
+                        <h3>My journey</h3>
+                        <p>I've been exploring design and development, learning new technologies and building creative projects along the way.</p>
+                    </div>
+
+                    <div class="me-image" data-reveal="mask">
+                        <img src="images/profile-placeholder.svg" alt="Portrait of Shaun Khalira" width="700" height="800" loading="lazy" decoding="async">
+                    </div>
+
+                    <div class="me-item item-three" data-reveal="right">
+                        <span class="me-number">03</span>
+                        <h3>My approach</h3>
+                        <p>I believe great digital experiences come from balancing creativity, functionality and attention to detail.</p>
+
+                        <a href="#contact" class="me-button">
+                            <span class="arrow-circle" aria-hidden="true">&rarr;</span>
+                            <span class="button-text">Get in touch</span>
+                        </a>
+                    </div>
+
+                    <div class="me-item item-four" data-reveal="left">
+                        <span class="me-number">04</span>
+                        <h3>What I do</h3>
+                        <p>I create websites, design user interfaces and develop digital solutions for businesses and individuals.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= CONTACT ================= -->
+    <footer id="contact" class="contact">
+
+        <div class="foot">
+
+            <nav class="act1" aria-label="Footer" data-reveal>
+                <p class="footer-title">Explore</p>
+                <ul>
+                    <li><a href="#home">Home <span aria-hidden="true">&#8599;</span></a></li>
+                    <li><a href="#projects">Projects <span aria-hidden="true">&#8599;</span></a></li>
+                    <li><a href="#skills">Skills <span aria-hidden="true">&#8599;</span></a></li>
+                    <li><a href="#about">About me <span aria-hidden="true">&#8599;</span></a></li>
+                    <li><a href="#contact">Contact <span aria-hidden="true">&#8599;</span></a></li>
+                </ul>
+            </nav>
+
+            <div class="act2" data-reveal>
+                <p class="contact-tag">Have a project in mind?</p>
+
+                <h2>
+                    Don't be a stranger.
+                    <span>Let's talk.</span>
+                </h2>
+
+                <p class="contact-description">
+                    The journey is just beginning. Let's create something meaningful together.
+                </p>
+
+                <a href="mailto:shaunkhalira74@gmail.com" class="contact-cta">
+                    Get in touch <span aria-hidden="true">&#8599;</span>
+                </a>
+
+                <p class="contact-wordmark" aria-hidden="true">Contact<span>.</span></p>
+            </div>
+
+            <div class="act3" data-reveal>
+                <p class="footer-title">Find me here</p>
+
+                <div class="contact-row">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:shaunkhalira74@gmail.com">shaunkhalira74@gmail.com <span aria-hidden="true">&#8599;</span></a>
+                    <button class="copy-email" type="button" data-copy-email="shaunkhalira74@gmail.com">Copy email</button><span class="copy-status" aria-live="polite"></span>
+                </div>
+
+                <div class="contact-row">
+                    <span class="contact-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/shaun-khalira-2a2879404" target="_blank" rel="noopener noreferrer">
+                        Connect with me <span aria-hidden="true">&#8599;</span><span class="sr-only">(opens in a new tab)</span>
+                    </a>
+                </div>
+
+                <div class="contact-row">
+                    <span class="contact-label">GitHub</span>
+                    <a href="https://github.com/nameless-8-kidd" target="_blank" rel="noopener noreferrer">
+                        Shaun Khalira <span aria-hidden="true">&#8599;</span><span class="sr-only">(opens in a new tab)</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom" data-reveal="fade">
+            <p>&copy; 2026 Shaun Khalira. All rights reserved.</p>
+            <a href="#home">Back to top &uarr;</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>

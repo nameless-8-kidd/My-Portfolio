@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163A34"/><stop offset="1" stop-color="#203F42"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="18"/></filter></defs>
+    <rect width="1200" height="650" fill="url(#g)"/><circle cx="1050" cy="90" r="180" fill="#DFD6AE" opacity=".07" filter="url(#s)"/>
+    
+    <text x="70" y="90" fill="#B6D6C6" font-family="Arial" font-size="24" letter-spacing="5">JAVA BANKING ASSIGNMENT</text>
+    <text x="70" y="160" fill="#F5F7F4" font-family="Arial" font-size="62" font-weight="700">Trust Bank</text>
+    <text x="70" y="205" fill="#B9C3B8" font-family="Arial" font-size="23">Account access and transaction workflows</text>
+    <rect x="70" y="260" width="1060" height="320" rx="24" fill="#F5F7F4"/>
+    <rect x="70" y="260" width="220" height="320" rx="24" fill="#153D35"/>
+    <text x="105" y="310" fill="#D3E7D8" font-family="Arial" font-size="23" font-weight="700">TRUST BANK</text>
+    <text x="105" y="370" fill="#F5F7F4" font-family="Arial" font-size="18">Account</text><text x="105" y="415" fill="#C1D5C8" font-family="Arial" font-size="18">Transactions</text><text x="105" y="460" fill="#C1D5C8" font-family="Arial" font-size="18">Transfers</text><text x="105" y="505" fill="#C1D5C8" font-family="Arial" font-size="18">History</text>
+    <text x="330" y="315" fill="#173C32" font-family="Arial" font-size="27" font-weight="700">Account overview</text>
+    <rect x="330" y="345" width="720" height="95" rx="14" fill="#E2EEE6"/>
+    <text x="360" y="385" fill="#315D4C" font-family="Arial" font-size="18">Available balance</text><text x="360" y="420" fill="#173C32" font-family="Arial" font-size="31" font-weight="700">R 12,450.00</text>
+    <rect x="330" y="465" width="210" height="70" rx="12" fill="#EAF0EC"/><rect x="560" y="465" width="210" height="70" rx="12" fill="#EAF0EC"/><rect x="790" y="465" width="260" height="70" rx="12" fill="#EAF0EC"/>
+    <text x="355" y="508" fill="#315D4C" font-family="Arial" font-size="17">Deposit</text><text x="585" y="508" fill="#315D4C" font-family="Arial" font-size="17">Withdraw</text><text x="815" y="508" fill="#315D4C" font-family="Arial" font-size="17">Transfer funds</text>
+</svg>
