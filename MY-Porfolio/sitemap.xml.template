@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TEMPLATE ONLY: replace every example.invalid URL with the verified public portfolio URL,
+     then save this file as sitemap.xml before deployment. Do not publish this template unchanged. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.invalid/</loc></url>
+  <url><loc>https://example.invalid/next-up.html</loc></url>
+  <url><loc>https://example.invalid/ticket-forge.html</loc></url>
+  <url><loc>https://example.invalid/trust-bank.html</loc></url>
+</urlset>
